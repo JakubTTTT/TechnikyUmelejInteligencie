@@ -9,5 +9,5 @@ Dataset: https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
 2. V menu dajte "Spustiť všetko" a počkajte, kým dobehne trénovanie a vykreslia sa grafy
 
 S pozdravom,
-Tomáš Žalobín
-Jakub Tomko
+\nTomáš Žalobín
+\nJakub Tomko
