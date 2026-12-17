@@ -1,4 +1,4 @@
-# TechnikyUmelejInteligencie
+# Techniky Umelej Inteligencie
 
 Predikcia časového priebehu spotreby energie (LSTM vs. MLP)
 
@@ -10,4 +10,4 @@ Dataset: https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
 
 S pozdravom,<br>
 Tomáš Žalobín<br>
-Jakub Tomko<br>
+Jakub Tomko
