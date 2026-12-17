@@ -8,6 +8,6 @@ Dataset: https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
 1. Otvorte .ipynb notebook v Google Colab
 2. V menu dajte "Spustiť všetko" a počkajte, kým dobehne trénovanie a vykreslia sa grafy
 
-S pozdravom,
-\nTomáš Žalobín
-\nJakub Tomko
+S pozdravom,<br>
+Tomáš Žalobín<br>
+Jakub Tomko<br>
